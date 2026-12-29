@@ -1,5 +1,6 @@
 http://btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p:80/announce
 http://freetracker.i2p:7331/announce
+http://hj6quxfmmfeeyuxuqj3lqpbaptdfrq5vjsqvkpcau2b65lrj2cfq.b32.i2p:80/a
 http://kyu.i2p:80/a
 http://opentracker.dg2.i2p:80/a
 http://opentracker.fattydove.i2p:80/a
@@ -9,6 +10,7 @@ http://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:80/announce
 http://tracker.insulaocculta.i2p:80/a
 http://trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p:80/announce
 http://yet-another-public-tracker.i2p:80/announce
+udp://hj6quxfmmfeeyuxuqj3lqpbaptdfrq5vjsqvkpcau2b65lrj2cfq.b32.i2p:6969/a
 udp://opentracker.dg2.i2p:6969/a
 udp://opentracker.skank.i2p:6969/a
 udp://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:6969/announce
